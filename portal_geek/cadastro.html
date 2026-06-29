@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pré-Cadastro – GeekCon 2025</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <header id="navbar">
+    <div class="logo">GEEK<span>CON</span></div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="atracoes.html">Atrações</a></li>
+        <li><a href="cronograma.html">Cronograma</a></li>
+        <li><a href="cadastro.html" class="active">Pré-Cadastro</a></li>
+      </ul>
+    </nav>
+    <button id="theme-toggle" title="Alternar tema">☀️</button>
+  </header>
+
+  <main class="section" id="cadastro-section">
+    <h2 class="section-title">Pré-<span>Cadastro</span></h2>
+    <p class="section-sub">Garanta seu lugar no maior evento geek do Brasil. Gratuito!</p>
+
+    <form id="form-cadastro" novalidate>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="nome"><i class="fa fa-user"></i> Nome completo *</label>
+          <input type="text" id="nome" name="nome" placeholder="Seu nome" required />
+          <span class="erro-msg">Por favor, informe seu nome.</span>
+        </div>
+        <div class="form-group">
+          <label for="email"><i class="fa fa-envelope"></i> E-mail *</label>
+          <input type="email" id="email" name="email" placeholder="seu@email.com" required />
+          <span class="erro-msg">Por favor, informe um e-mail válido.</span>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="cidade"><i class="fa fa-location-dot"></i> Cidade *</label>
+          <input type="text" id="cidade" name="cidade" placeholder="Sua cidade" required />
+          <span class="erro-msg">Por favor, informe sua cidade.</span>
+        </div>
+        <div class="form-group">
+          <label for="faixa"><i class="fa fa-person"></i> Faixa etária *</label>
+          <select id="faixa" name="faixa" required>
+            <option value="">Selecione...</option>
+            <option value="menor14">Menor de 14 anos</option>
+            <option value="14-17">14 a 17 anos</option>
+            <option value="18-25">18 a 25 anos</option>
+            <option value="26-35">26 a 35 anos</option>
+            <option value="36+">Acima de 36 anos</option>
+          </select>
+          <span class="erro-msg">Por favor, selecione sua faixa etária.</span>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="evento"><i class="fa fa-star"></i> Evento de maior interesse *</label>
+        <select id="evento" name="evento" required>
+          <option value="">Selecione o evento...</option>
+          <option value="cosplay">Cosplay Battle</option>
+          <option value="games">Torneio GeekCon Gaming</option>
+          <option value="anime">Painel: O Futuro dos Animes</option>
+          <option value="hqs">Exposição Quadrinhos BR</option>
+          <option value="hackathon">Hackathon Geek Dev</option>
+          <option value="show">Show de Encerramento</option>
+        </select>
+        <span class="erro-msg">Por favor, selecione um evento.</span>
+      </div>
+
+      <button type="submit" id="btn-submit">
+        <i class="fa fa-paper-plane"></i> Enviar Pré-Cadastro
+      </button>
+
+      <div id="msg-sucesso">
+        <i class="fa fa-circle-check" style="font-size:1.5rem"></i><br/>
+        Pré-cadastro realizado com sucesso!<br/>
+        <small>Em breve você receberá mais informações por e-mail.</small>
+      </div>
+
+    </form>
+  </main>
+
+  <footer>
+    <p><span>GeekCon 2025</span> · Todos os direitos reservados · <i class="fa fa-heart" style="color:#ef4444"></i></p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
